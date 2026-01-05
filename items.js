@@ -1224,7 +1224,7 @@ const ItemDB = {
         stats: { attack: 5 },
         desc: "裝備後生效：攻擊 +5",
         lore: "最基礎的鐵劍，粗糙但堪用。",
-        image: "image/equipment/iron_sword.png",
+        image: "image/equipment/iron_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1238,7 +1238,7 @@ const ItemDB = {
         stats: { attack: 10 },
         desc: "裝備後生效：攻擊 +10",
         lore: "經過反覆鍛打的鋼劍，鋒利耐用。",
-        image: "image/equipment/steel_sword.png",
+        image: "image/equipment/steel_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1252,7 +1252,7 @@ const ItemDB = {
         stats: { attack: 15, critRate: 0.01 },
         desc: "裝備後生效：攻擊 +15，暴擊率 +1%",
         lore: "青銅鑄就，劍身泛著幽光。",
-        image: "image/equipment/bronze_sword.png",
+        image: "image/equipment/bronze_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1266,7 +1266,7 @@ const ItemDB = {
         stats: { attack: 25, critRate: 0.02 },
         desc: "裝備後生效：攻擊 +25，暴擊率 +2%",
         lore: "以寒鐵煉製，劍身冰寒刺骨。",
-        image: "image/equipment/cold_iron_sword.png",
+        image: "image/equipment/cold_iron_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1280,7 +1280,7 @@ const ItemDB = {
         stats: { attack: 40, critRate: 0.03, speed: 2 },
         desc: "裝備後生效：攻擊 +40，暴擊率 +3%，速度 +2",
         lore: "百煉玄鐵，削鐵如泥。",
-        image: "image/equipment/mystic_sword.png",
+        image: "image/equipment/mystic_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1294,7 +1294,7 @@ const ItemDB = {
         stats: { attack: 60, critRate: 0.05, speed: 3 },
         desc: "裝備後生效：攻擊 +60，暴擊率 +5%，速度 +3",
         lore: "靈氣灌注的鋼劍，劍鋒吞吐寒光。",
-        image: "image/equipment/spirit_sword.png",
+        image: "image/equipment/spirit_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1308,7 +1308,7 @@ const ItemDB = {
         stats: { attack: 90, critRate: 0.08, speed: 5 },
         desc: "裝備後生效：攻擊 +90，暴擊率 +8%，速度 +5",
         lore: "劍身赤紅如火，揮舞時火焰纏繞。",
-        image: "image/equipment/flame_sword.png",
+        image: "image/equipment/flame_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1322,7 +1322,7 @@ const ItemDB = {
         stats: { attack: 130, critRate: 0.12, speed: 8 },
         desc: "裝備後生效：攻擊 +130，暴擊率 +12%，速度 +8",
         lore: "虛空之力凝聚而成，劍身若隱若現。",
-        image: "image/equipment/void_sword.png",
+        image: "image/equipment/void_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1336,7 +1336,7 @@ const ItemDB = {
         stats: { attack: 200, critRate: 0.20, speed: 10 },
         desc: "裝備後生效：攻擊 +200，暴擊率 +20%，速度 +10",
         lore: "天罡星力鑄成的神劍，威震八方。",
-        image: "image/equipment/heaven_sword.png",
+        image: "image/equipment/heaven_sword.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1352,7 +1352,7 @@ const ItemDB = {
         stats: { defense: 2, hp: 10 },
         desc: "裝備後生效：防禦 +2，生命 +10",
         lore: "普通的布帽，聊勝於無。",
-        image: "image/equipment/cloth_hat.png",
+        image: "image/equipment/cloth_hat.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1366,7 +1366,7 @@ const ItemDB = {
         stats: { defense: 5, hp: 20 },
         desc: "裝備後生效：防禦 +5，生命 +20",
         lore: "粗糙的鐵盔，能擋住一些攻擊。",
-        image: "image/equipment/iron_helm.png",
+        image: "image/equipment/iron_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1380,7 +1380,7 @@ const ItemDB = {
         stats: { defense: 8, hp: 35 },
         desc: "裝備後生效：防禦 +8，生命 +35",
         lore: "青銅打造的頭盔，堅固耐用。",
-        image: "image/equipment/bronze_helm.png",
+        image: "image/equipment/bronze_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1394,7 +1394,7 @@ const ItemDB = {
         stats: { defense: 12, hp: 50 },
         desc: "裝備後生效：防禦 +12，生命 +50",
         lore: "精鋼鍛造，防護力大幅提升。",
-        image: "image/equipment/steel_helm.png",
+        image: "image/equipment/steel_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1408,7 +1408,7 @@ const ItemDB = {
         stats: { defense: 18, hp: 80 },
         desc: "裝備後生效：防禦 +18，生命 +80",
         lore: "玄鐵頭盔，堅不可摧。",
-        image: "image/equipment/mystic_helm.png",
+        image: "image/equipment/mystic_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1422,7 +1422,7 @@ const ItemDB = {
         stats: { defense: 25, hp: 120 },
         desc: "裝備後生效：防禦 +25，生命 +120",
         lore: "靈氣加持的頭盔，光華流轉。",
-        image: "image/equipment/spirit_helm.png",
+        image: "image/equipment/spirit_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1436,7 +1436,7 @@ const ItemDB = {
         stats: { defense: 35, hp: 180 },
         desc: "裝備後生效：防禦 +35，生命 +180",
         lore: "以龍鱗鑄成，龍威凜然。",
-        image: "image/equipment/dragon_helm.png",
+        image: "image/equipment/dragon_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1450,7 +1450,7 @@ const ItemDB = {
         stats: { defense: 50, hp: 250 },
         desc: "裝備後生效：防禦 +50，生命 +250",
         lore: "鳳凰羽毛編織而成，華貴非凡。",
-        image: "image/equipment/phoenix_helm.png",
+        image: "image/equipment/phoenix_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1464,7 +1464,7 @@ const ItemDB = {
         stats: { defense: 80, hp: 400 },
         desc: "裝備後生效：防禦 +80，生命 +400",
         lore: "天罡星力凝聚的神盔，萬法不侵。",
-        image: "image/equipment/heaven_helm.png",
+        image: "image/equipment/heaven_helm.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1480,7 +1480,7 @@ const ItemDB = {
         stats: { defense: 3, hp: 15 },
         desc: "裝備後生效：防禦 +3，生命 +15",
         lore: "簡單的布袍，略有防護。",
-        image: "image/equipment/cloth_robe.png",
+        image: "image/equipment/cloth_robe.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1494,7 +1494,7 @@ const ItemDB = {
         stats: { defense: 7, hp: 30 },
         desc: "裝備後生效：防禦 +7，生命 +30",
         lore: "獸皮製成的護甲，輕便靈活。",
-        image: "image/equipment/leather_armor.png",
+        image: "image/equipment/leather_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1508,7 +1508,7 @@ const ItemDB = {
         stats: { defense: 12, hp: 50 },
         desc: "裝備後生效：防禦 +12，生命 +50",
         lore: "青銅鎧甲，防護力不俗。",
-        image: "image/equipment/bronze_armor.png",
+        image: "image/equipment/bronze_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1522,7 +1522,7 @@ const ItemDB = {
         stats: { defense: 18, hp: 75 },
         desc: "裝備後生效：防禦 +18，生命 +75",
         lore: "精鋼打造的重甲，堅固可靠。",
-        image: "image/equipment/steel_armor.png",
+        image: "image/equipment/steel_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1536,7 +1536,7 @@ const ItemDB = {
         stats: { defense: 27, hp: 120 },
         desc: "裝備後生效：防禦 +27，生命 +120",
         lore: "玄鐵鎧甲，刀槍不入。",
-        image: "image/equipment/mystic_armor.png",
+        image: "image/equipment/mystic_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1550,7 +1550,7 @@ const ItemDB = {
         stats: { defense: 38, hp: 180 },
         desc: "裝備後生效：防禦 +38，生命 +180",
         lore: "靈氣環繞的鎧甲，堅不可摧。",
-        image: "image/equipment/spirit_armor.png",
+        image: "image/equipment/spirit_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1564,7 +1564,7 @@ const ItemDB = {
         stats: { defense: 53, hp: 270 },
         desc: "裝備後生效：防禦 +53，生命 +270",
         lore: "真龍鱗片編織而成，龍威護體。",
-        image: "image/equipment/dragon_armor.png",
+        image: "image/equipment/dragon_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1578,7 +1578,7 @@ const ItemDB = {
         stats: { defense: 75, hp: 375 },
         desc: "裝備後生效：防禦 +75，生命 +375",
         lore: "鳳凰羽毛編織的神衣，輕盈如無物。",
-        image: "image/equipment/phoenix_armor.png",
+        image: "image/equipment/phoenix_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1592,7 +1592,7 @@ const ItemDB = {
         stats: { defense: 120, hp: 600 },
         desc: "裝備後生效：防禦 +120，生命 +600",
         lore: "天罡星力凝聚的神甲，萬劫不壞。",
-        image: "image/equipment/heaven_armor.png",
+        image: "image/equipment/heaven_armor.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1608,7 +1608,7 @@ const ItemDB = {
         stats: { defense: 2, hp: 10 },
         desc: "裝備後生效：防禦 +2，生命 +10",
         lore: "普通的布褲，略有防護。",
-        image: "image/equipment/cloth_pants.png",
+        image: "image/equipment/cloth_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1622,7 +1622,7 @@ const ItemDB = {
         stats: { defense: 5, hp: 20 },
         desc: "裝備後生效：防禦 +5，生命 +20",
         lore: "獸皮製成的護腿，靈活耐用。",
-        image: "image/equipment/leather_pants.png",
+        image: "image/equipment/leather_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1636,7 +1636,7 @@ const ItemDB = {
         stats: { defense: 8, hp: 35 },
         desc: "裝備後生效：防禦 +8，生命 +35",
         lore: "青銅護腿，保護下盤。",
-        image: "image/equipment/bronze_pants.png",
+        image: "image/equipment/bronze_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1650,7 +1650,7 @@ const ItemDB = {
         stats: { defense: 12, hp: 50 },
         desc: "裝備後生效：防禦 +12，生命 +50",
         lore: "精鋼打造的護腿，堅固可靠。",
-        image: "image/equipment/steel_pants.png",
+        image: "image/equipment/steel_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1664,7 +1664,7 @@ const ItemDB = {
         stats: { defense: 18, hp: 80 },
         desc: "裝備後生效：防禦 +18，生命 +80",
         lore: "玄鐵護腿，防護周全。",
-        image: "image/equipment/mystic_pants.png",
+        image: "image/equipment/mystic_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1678,7 +1678,7 @@ const ItemDB = {
         stats: { defense: 25, hp: 120 },
         desc: "裝備後生效：防禦 +25，生命 +120",
         lore: "靈氣加持的護腿，輕盈靈動。",
-        image: "image/equipment/spirit_pants.png",
+        image: "image/equipment/spirit_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1692,7 +1692,7 @@ const ItemDB = {
         stats: { defense: 35, hp: 180 },
         desc: "裝備後生效：防禦 +35，生命 +180",
         lore: "龍鱗編織的護腿，龍威護體。",
-        image: "image/equipment/dragon_pants.png",
+        image: "image/equipment/dragon_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1706,7 +1706,7 @@ const ItemDB = {
         stats: { defense: 50, hp: 250 },
         desc: "裝備後生效：防禦 +50，生命 +250",
         lore: "鳳凰羽毛編織的護腿，華貴非凡。",
-        image: "image/equipment/phoenix_pants.png",
+        image: "image/equipment/phoenix_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1720,7 +1720,7 @@ const ItemDB = {
         stats: { defense: 80, hp: 400 },
         desc: "裝備後生效：防禦 +80，生命 +400",
         lore: "天罡星力凝聚的神腿，步履生風。",
-        image: "image/equipment/heaven_pants.png",
+        image: "image/equipment/heaven_pants.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1736,7 +1736,7 @@ const ItemDB = {
         stats: { defense: 1, speed: 1 },
         desc: "裝備後生效：防禦 +1，速度 +1",
         lore: "簡單的布鞋，輕便舒適。",
-        image: "image/equipment/cloth_shoes.png",
+        image: "image/equipment/cloth_shoes.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1750,7 +1750,7 @@ const ItemDB = {
         stats: { defense: 3, speed: 2 },
         desc: "裝備後生效：防禦 +3，速度 +2",
         lore: "獸皮製成的靴子，耐磨耐用。",
-        image: "image/equipment/leather_boots.png",
+        image: "image/equipment/leather_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1764,7 +1764,7 @@ const ItemDB = {
         stats: { defense: 5, speed: 3 },
         desc: "裝備後生效：防禦 +5，速度 +3",
         lore: "青銅打造的戰靴，穩重有力。",
-        image: "image/equipment/bronze_boots.png",
+        image: "image/equipment/bronze_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1778,7 +1778,7 @@ const ItemDB = {
         stats: { defense: 8, speed: 4 },
         desc: "裝備後生效：防禦 +8，速度 +4",
         lore: "精鋼戰靴，行動迅捷。",
-        image: "image/equipment/steel_boots.png",
+        image: "image/equipment/steel_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1792,7 +1792,7 @@ const ItemDB = {
         stats: { defense: 12, speed: 6 },
         desc: "裝備後生效：防禦 +12，速度 +6",
         lore: "玄鐵戰靴，步履如飛。",
-        image: "image/equipment/mystic_boots.png",
+        image: "image/equipment/mystic_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1806,7 +1806,7 @@ const ItemDB = {
         stats: { defense: 17, speed: 8 },
         desc: "裝備後生效：防禦 +17，速度 +8",
         lore: "靈氣加持的戰靴，身輕如燕。",
-        image: "image/equipment/spirit_boots.png",
+        image: "image/equipment/spirit_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1820,7 +1820,7 @@ const ItemDB = {
         stats: { defense: 23, speed: 11 },
         desc: "裝備後生效：防禦 +23，速度 +11",
         lore: "龍鱗編織的戰靴，踏雲而行。",
-        image: "image/equipment/dragon_boots.png",
+        image: "image/equipment/dragon_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1834,7 +1834,7 @@ const ItemDB = {
         stats: { defense: 33, speed: 15 },
         desc: "裝備後生效：防禦 +33，速度 +15",
         lore: "鳳凰羽毛編織的神靴，如履平地。",
-        image: "image/equipment/phoenix_boots.png",
+        image: "image/equipment/phoenix_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -1848,7 +1848,7 @@ const ItemDB = {
         stats: { defense: 53, speed: 20 },
         desc: "裝備後生效：防禦 +53，速度 +20",
         lore: "天罡星力凝聚的神靴，縮地成寸。",
-        image: "image/equipment/heaven_boots.png",
+        image: "image/equipment/heaven_boots.webp",
         shop: { isShopItem: false },
         canUse() { return { ok: true }; }
     },
@@ -2723,7 +2723,7 @@ const ItemDB = {
         name: "黃階心法卷軸",
         type: "technique_scroll",
         rarity: "green",
-        image: "image/tech_green_bg.png",
+        image: "image/tech_green_bg.webp",
         desc: "可學習黃階心法（需要悟性 ≥ 5）。",
         lore: "修士入門常見的黃階心法，以卷軸形式流通。",
         autoConsume: true,
@@ -2763,7 +2763,7 @@ const ItemDB = {
         name: "玄階心法卷軸",
         type: "technique_scroll",
         rarity: "blue",
-        image: "image/tech_blue_bg.png",
+        image: "image/tech_blue_bg.webp",
         desc: "可學習玄階心法（需要悟性 ≥ 10）。",
         lore: "氣旋如水，周天運轉自成迴圈。",
         autoConsume: true,
@@ -2803,7 +2803,7 @@ const ItemDB = {
         name: "地階心法卷軸",
         type: "technique_scroll",
         rarity: "purple",
-        image: "image/tech_purple_bg.png",
+        image: "image/tech_purple_bg.webp",
         desc: "可學習地階心法（需要悟性 ≥ 15）。",
         lore: "地脈靈氣為引，真氣如奔雷而動。",
         autoConsume: true,
@@ -2843,7 +2843,7 @@ const ItemDB = {
         name: "天階心法卷軸",
         type: "technique_scroll",
         rarity: "orange",
-        image: "image/tech_orange_bg.png",
+        image: "image/tech_orange_bg.webp",
         desc: "可學習天階心法（需要悟性 ≥ 20）。",
         lore: "據說是上古仙人所遺，能令真氣如海潮奔騰。",
         autoConsume: true,

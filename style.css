@@ -2,7 +2,7 @@
 body {
     margin: 0;
     font-family: "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif;
-    background: url('image/main_bg.png') no-repeat center center fixed;
+    background: url('image/main_bg.webp') no-repeat center center fixed;
     background-size: cover;
     color: #eee;
     display: flex;
@@ -324,7 +324,7 @@ button:active {
 .tech-green {
     color: #7bf57b;
     border-color: #4fbf5d;
-    background: url('image/tech_green_bg.png') no-repeat center center;
+    background: url('image/tech_green_bg.webp') no-repeat center center;
     background-size: cover;
     text-shadow: 0 0 6px #7bf57baa;
 }
@@ -333,7 +333,7 @@ button:active {
 .tech-blue {
     color: #6bbaff;
     border-color: #3f7fbf;
-    background: url('image/tech_blue_bg.png') no-repeat center center;
+    background: url('image/tech_blue_bg.webp') no-repeat center center;
     background-size: cover;
     text-shadow: 0 0 6px #6bbaffaa;
 }
@@ -342,7 +342,7 @@ button:active {
 .tech-purple {
     color: #c28bff;
     border-color: #8b56d1;
-    background: url('image/tech_purple_bg.png') no-repeat center center;
+    background: url('image/tech_purple_bg.webp') no-repeat center center;
     background-size: cover;
     text-shadow: 0 0 8px #c28bffaa;
 }
@@ -351,7 +351,7 @@ button:active {
 .tech-orange {
     color: #ffd8a8;
     border-color: #ff9444;
-    background: url('image/tech_orange_bg.png') no-repeat center center;
+    background: url('image/tech_orange_bg.webp') no-repeat center center;
     background-size: cover;
     text-shadow: 0 0 8px #ffb347aa;
 }

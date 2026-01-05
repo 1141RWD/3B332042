@@ -678,7 +678,7 @@ function animateUltimateGoldenCircle(fightArea) {
                     for (let col = 0; col < swordsPerRow; col++) {
                         setTimeout(() => {
                             const sword = document.createElement("img");
-                            sword.src = "image/aAA0lnedwg-Photoroom.png";
+                            sword.src = "image/aAA0lnedwg-Photoroom.webp";
 
                             // 在玩家頭頂排成一排
                             const startX = 15 + col * 2; // 水平排列
