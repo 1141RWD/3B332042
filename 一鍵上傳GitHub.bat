@@ -1,8 +1,17 @@
 @echo off
 echo ==========================================
 echo       Uploading to GitHub...
+echo       Target: https://github.com/1141RWD/3B332042/
 echo ==========================================
 echo.
+
+echo 0. Configuring Remote...
+if not exist .git (
+    echo Initializing Git repository...
+    git init
+    git branch -M main
+)
+git remote set-url origin https://github.com/1141RWD/3B332042.git || git remote add origin https://github.com/1141RWD/3B332042.git
 
 echo 1. Adding files...
 git add .
